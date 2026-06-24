@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Materi Analisis Data - Informatika Kelas XI SMA. Pelajari data, informasi, pengolahan data, visualisasi data, grafik, dan tabel.">
+  <meta name="keywords" content="analisis data, data, informasi, visualisasi data, grafik, tabel, informatika kelas 11">
+  <meta name="author" content="DILLABELAJAR.ID">
+  <title>BAB 4 - Analisis Data | DILLABELAJAR.ID</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Animated Background -->
+  <div class="animated-bg">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">DILLABELAJAR.ID</a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Beranda</a></li>
+        <li><a href="materi.html" class="nav-link">Materi</a></li>
+        <li><a href="latihan-soal.html" class="nav-link">Latihan Soal</a></li>
+        <li><a href="pembahasan-soal.html" class="nav-link">Pembahasan Soal</a></li>
+      </ul>
+
+      <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      
+      <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Materi Hero -->
+  <section class="materi-hero">
+    <div class="materi-hero-content">
+      <span class="materi-badge">📖 Bab 4 dari 6</span>
+      <h1 class="materi-title">Analisis Data</h1>
+      <p class="materi-description">Belajar tentang data, informasi, pengolahan data, visualisasi data, grafik, dan tabel untuk pengambilan keputusan</p>
+    </div>
+  </section>
+
+  <!-- Materi Content -->
+  <div class="container">
+    <div class="materi-content">
+      
+      <!-- Progress Belajar -->
+      <div class="reveal">
+        <div class="progress-container">
+          <div class="progress-bar" data-progress="66" style="width: 0%"></div>
+        </div>
+        <p style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem;">Progress Belajar: 66% (Bab 4 dari 6)</p>
+      </div>
+
+      <!-- Data vs Informasi -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Data vs Informasi</h2>
+        <p class="materi-text">
+          Data dan informasi sering dianggap sama, tapi sebenarnya berbeda. Data adalah fakta mentah yang belum diolah, sedangkan informasi adalah data yang sudah diolah dan memiliki makna.
+        </p>
+        
+        <div class="contoh-box">
+          <div class="contoh-title">📊 Perbedaan Data dan Informasi</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Data (Fakta Mentah):</strong><br>
+            • 30, 25, 28, 32, 27<br>
+            • Hanya angka tanpa konteks<br>
+            • Belum memiliki makna<br><br>
+            <strong>Informasi (Data Terolah):</strong><br>
+            • "Rata-rata nilai kelas adalah 28,4"<br>
+            • Memiliki konteks dan makna<br>
+            • Dapat digunakan untuk pengambilan keputusan<br><br>
+            <strong>Proses:</strong> Data → Pengolahan → Informasi
+          </p>
+        </div>
+      </div>
+
+      <!-- Pengolahan Data -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Pengolahan Data</h2>
+        <p class="materi-text">
+          Pengolahan data adalah proses mengubah data mentah menjadi informasi yang berguna melalui serangkaian tahapan: pengumpulan, penyortiran, klasifikasi, analisis, dan penyajian.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Tahapan Pengolahan Data:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>Pengumpulan (Collection):</strong> Mengumpulkan data dari berbagai sumber</li>
+          <li><strong>Penyortiran (Sorting):</strong> Menyusun data secara teratur</li>
+          <li><strong>Klasifikasi (Classification):</strong> Mengelompokkan data berdasarkan kategori</li>
+          <li><strong>Analisis (Analysis):</strong> Menganalisis data untuk menemukan pola</li>
+          <li><strong>Penyajian (Presentation):</strong> Menyajikan data dalam bentuk yang mudah dipahami</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🔄 Contoh Pengolahan Data</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Skenario:</strong> Guru ingin mengetahui performa kelas<br><br>
+            1. <strong>Pengumpulan:</strong> Kumpulkan nilai ujian 30 siswa<br>
+            2. <strong>Penyortiran:</strong> Urutkan dari nilai terendah ke tertinggi<br>
+            3. <strong>Klasifikasi:</strong> Kelompokkan menjadi A (90-100), B (80-89), C (70-79), D (<70)<br>
+            4. <strong>Analisis:</strong> Hitung rata-rata, nilai tertinggi, nilai terendah<br>
+            5. <strong>Penyajian:</strong> Tampilkan dalam grafik batang
+          </p>
+        </div>
+      </div>
+
+      <!-- Visualisasi Data -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Visualisasi Data</h2>
+        <p class="materi-text">
+          Visualisasi data adalah cara menyajikan data dalam bentuk grafis yang mudah dipahami. Visualisasi membantu kita memahami pola, tren, dan hubungan dalam data dengan lebih cepat dan efektif.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Jenis-jenis Visualisasi Data:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>Grafik Batang (Bar Chart):</strong> Untuk membandingkan data antar kategori</li>
+          <li><strong>Diagram Lingkaran (Pie Chart):</strong> Untuk menunjukkan proporsi atau persentase</li>
+          <li><strong>Grafik Garis (Line Chart):</strong> Untuk menunjukkan tren dari waktu ke waktu</li>
+          <li><strong>Diagram Titik (Scatter Plot):</strong> Untuk menunjukkan hubungan antar variabel</li>
+          <li><strong>Histogram:</strong> Untuk menunjukkan distribusi data</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">📈 Kapan Menggunakan Tiap Jenis?</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Grafik Batang:</strong><br>
+            • Membandingkan penjualan 5 produk<br>
+            • Menampilkan jumlah siswa per kelas<br><br>
+            <strong>Diagram Lingkaran:</strong><br>
+            • Persentase pemilih dalam pemilihan umum<br>
+            • Komposisi pengeluaran bulanan<br><br>
+            <strong>Grafik Garis:</strong><br>
+            • Perubahan suhu selama 1 tahun<br>
+            • Pertumbuhan followers Instagram<br><br>
+            <strong>Diagram Titik:</strong><br>
+            • Hubungan antara jam belajar dan nilai ujian<br>
+            • Hubungan antara harga dan permintaan
+          </p>
+        </div>
+      </div>
+
+      <!-- Grafik -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Grafik dalam Analisis Data</h2>
+        <p class="materi-text">
+          Grafik adalah representasi visual dari data yang memudahkan kita memahami informasi. Grafik dapat dibuat menggunakan berbagai tools seperti Microsoft Excel, Google Sheets, atau tools online.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Elemen Penting Grafik:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>Judul:</strong> Menjelaskan isi grafik</li>
+          <li><strong>Sumbu X (Horizontal):</strong> Biasanya variabel independen</li>
+          <li><strong>Sumbu Y (Vertikal):</strong> Biasanya variabel dependen</li>
+          <li><strong>Label:</strong> Penjelasan untuk sumbu dan data</li>
+          <li><strong>Skala:</strong> Rentang nilai yang ditampilkan</li>
+          <li><strong>Legenda:</strong> Penjelasan simbol atau warna yang digunakan</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">📊 Membaca Grafik dengan Benar</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Tips membaca grafik:</strong><br>
+            1. Baca judul untuk memahami konteks<br>
+            2. Perhatikan sumbu X dan Y (apa yang diukur?)<br>
+            3. Lihat skala (range nilai)<br>
+            4. Identifikasi tren (naik/turun/stabil)<br>
+            5. Perhatikan outlier (data yang tidak biasa)<br>
+            6. Baca legenda jika ada multiple data series<br><br>
+            <strong>Contoh:</strong> Grafik "Penjualan per Bulan" dengan sumbu X = bulan, sumbu Y = jumlah penjualan. Jika garis naik dari Januari ke Desember, berarti penjualan meningkat sepanjang tahun.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tabel -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Tabel dalam Analisis Data</h2>
+        <p class="materi-text">
+          Tabel adalah cara menyajikan data dalam bentuk baris dan kolom yang terstruktur. Tabel memudahkan kita melihat, membandingkan, dan menganalisis data secara sistematis.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Jenis-jenis Tabel:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>Tabel Sederhana:</strong> Hanya menampilkan data tanpa pengelompokan</li>
+          <li><strong>Tabel Frekuensi:</strong> Menampilkan frekuensi kemunculan data</li>
+          <li><strong>Tabel Distribusi:</strong> Menampilkan data yang dikelompokkan dalam interval</li>
+          <li><strong>Tabel Pivot:</strong> Tabel yang dapat diatur ulang untuk melihat data dari berbagai sudut</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">📋 Contoh Tabel Data</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Tabel Nilai Siswa:</strong><br>
+            <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+              <thead>
+                <tr style="background: var(--gradient-primary); color: white;">
+                  <th style="padding: 0.75rem; border: 1px solid var(--glass-border);">Nama</th>
+                  <th style="padding: 0.75rem; border: 1px solid var(--glass-border);">Matematika</th>
+                  <th style="padding: 0.75rem; border: 1px solid var(--glass-border);">Fisika</th>
+                  <th style="padding: 0.75rem; border: 1px solid var(--glass-border);">Rata-rata</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">Andi</td>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">85</td>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">88</td>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">86,5</td>
+                </tr>
+                <tr style="background: rgba(37, 99, 235, 0.05);">
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">Budi</td>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">78</td>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">82</td>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">80,0</td>
+                </tr>
+                <tr>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">Citra</td>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">92</td>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">90</td>
+                  <td style="padding: 0.75rem; border: 1px solid var(--glass-border);">91,0</td>
+                </tr>
+              </tbody>
+            </table>
+          </p>
+        </div>
+      </div>
+
+      <!-- Tools Analisis Data -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Tools untuk Analisis Data</h2>
+        <p class="materi-text">
+          Saat ini banyak tools yang dapat digunakan untuk analisis data, mulai dari yang sederhana hingga yang kompleks untuk data besar (big data).
+        </p>
+        
+        <ul class="materi-list">
+          <li><strong>Microsoft Excel:</strong> Tool spreadsheet paling populer untuk analisis data</li>
+          <li><strong>Google Sheets:</strong> Spreadsheet online yang bisa diakses dari mana saja</li>
+          <li><strong>Tableau:</strong> Tool visualisasi data yang powerful</li>
+          <li><strong>Power BI:</strong> Business intelligence tool dari Microsoft</li>
+          <li><strong>Python (Pandas, NumPy):</strong> Untuk analisis data kompleks dan big data</li>
+          <li><strong>R:</strong> Bahasa pemrograman untuk statistik dan analisis data</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🛠️ Excel untuk Analisis Data</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Fitur Excel untuk analisis:</strong><br>
+            • <strong>Sort & Filter:</strong> Menyortir dan menyaring data<br>
+            • <strong>PivotTable:</strong> Merangkum data dalam berbagai cara<br>
+            • <strong>Charts:</strong> Membuat grafik dari data<br>
+            • <strong>Formulas:</strong> SUM, AVERAGE, COUNT, IF, VLOOKUP<br>
+            • <strong>Conditional Formatting:</strong> Formatting otomatis berdasarkan kondisi<br><br>
+            Excel adalah tool yang sangat powerful untuk analisis data pemula hingga menengah.
+          </p>
+        </div>
+      </div>
+
+      <!-- Ringkasan -->
+      <div class="ringkasan-box reveal">
+        <h3 class="ringkasan-title">📋 Ringkasan Bab 4</h3>
+        <p class="materi-text" style="margin-bottom: 0;">
+          Analisis data adalah proses mengubah data mentah menjadi informasi yang berguna:<br><br>
+          1. <strong>Data vs Informasi:</strong> Data adalah fakta mentah, informasi adalah data terolah<br>
+          2. <strong>Pengolahan Data:</strong> Pengumpulan → Penyortiran → Klasifikasi → Analisis → Penyajian<br>
+          3. <strong>Visualisasi:</strong> Grafik batang, pie chart, line chart, scatter plot<br>
+          4. <strong>Grafik:</strong> Representasi visual data dengan sumbu X dan Y<br>
+          5. <strong>Tabel:</strong> Penyajian data dalam baris dan kolom<br>
+          6. <strong>Tools:</strong> Excel, Google Sheets, Tableau, Power BI, Python<br><br>
+          Analisis data adalah skill penting di era digital untuk pengambilan keputusan yang tepat.
+        </p>
+      </div>
+
+      <!-- Poin Penting -->
+      <div class="poin-penting reveal">
+        <h3 class="poin-penting-title">⭐ Poin Penting</h3>
+        <ul class="materi-list">
+          <li>Data adalah fakta mentah, informasi adalah data yang sudah diolah</li>
+          <li>Pengolahan data: pengumpulan, penyortiran, klasifikasi, analisis, penyajian</li>
+          <li>Visualisasi data membantu memahami pola dan tren</li>
+          <li>Grafik batang untuk perbandingan, pie chart untuk proporsi</li>
+          <li>Grafik garis untuk tren waktu, scatter plot untuk hubungan</li>
+          <li>Tabel menyajikan data dalam format baris dan kolom</li>
+          <li>Excel adalah tool analisis data yang paling populer</li>
+          <li>Analisis data digunakan untuk pengambilan keputusan</li>
+        </ul>
+      </div>
+
+      <!-- Navigation Buttons -->
+      <div class="navigation-buttons reveal">
+        <a href="materi-bab3.html" class="nav-button">
+          ← Bab Sebelumnya: Jaringan Komputer
+        </a>
+        <a href="materi-bab5.html" class="nav-button">
+          Bab Selanjutnya: Algoritma dan Pemrograman →
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">DILLABELAJAR.ID</div>
+      <p class="footer-text">Platform pembelajaran Informatika Kelas XI SMA</p>
+      <p class="footer-text">Belajar Yuk Biar Masa Depan Cerah</p>
+      <div class="footer-copyright">
+        <p>&copy; 2026 DILLABELAJAR.ID. All rights reserved.</p>
+        <p style="margin-top: 0.5rem;">Dibuat dengan ❤️ untuk siswa SMA Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

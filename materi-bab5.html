@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Materi Algoritma dan Pemrograman - Informatika Kelas XI SMA. Pelajari flowchart, pseudocode, variabel, percabangan, dan perulangan.">
+  <meta name="keywords" content="algoritma, pemrograman, flowchart, pseudocode, variabel, percabangan, perulangan, informatika kelas 11">
+  <meta name="author" content="DILLABELAJAR.ID">
+  <title>BAB 5 - Algoritma dan Pemrograman | DILLABELAJAR.ID</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Animated Background -->
+  <div class="animated-bg">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">DILLABELAJAR.ID</a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Beranda</a></li>
+        <li><a href="materi.html" class="nav-link">Materi</a></li>
+        <li><a href="latihan-soal.html" class="nav-link">Latihan Soal</a></li>
+        <li><a href="pembahasan-soal.html" class="nav-link">Pembahasan Soal</a></li>
+      </ul>
+
+      <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      
+      <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Materi Hero -->
+  <section class="materi-hero">
+    <div class="materi-hero-content">
+      <span class="materi-badge">📖 Bab 5 dari 6</span>
+      <h1 class="materi-title">Algoritma dan Pemrograman</h1>
+      <p class="materi-description">Mempelajari flowchart, pseudocode, variabel, percabangan, perulangan, dan dasar-dasar pemrograman komputer</p>
+    </div>
+  </section>
+
+  <!-- Materi Content -->
+  <div class="container">
+    <div class="materi-content">
+      
+      <!-- Progress Belajar -->
+      <div class="reveal">
+        <div class="progress-container">
+          <div class="progress-bar" data-progress="83" style="width: 0%"></div>
+        </div>
+        <p style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem;">Progress Belajar: 83% (Bab 5 dari 6)</p>
+      </div>
+
+      <!-- Pengertian Algoritma -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Apa itu Algoritma?</h2>
+        <p class="materi-text">
+          Algoritma adalah urutan langkah-langkah terstruktur, terbatas, dan jelas untuk menyelesaikan masalah atau mencapai tujuan tertentu. Algoritma harus memiliki karakteristik: input, output, jelas, terbatas, dan efektif.
+        </p>
+        
+        <div class="contoh-box">
+          <div class="contoh-title">💡 Contoh Algoritma Sehari-hari</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Algoritma Membuat Mie Instan:</strong><br>
+            1. Siapkan panci dan isi dengan 500ml air<br>
+            2. Nyalakan kompor dan tunggu air mendidih<br>
+            3. Masukkan mie ke dalam air panas<br>
+            4. Tunggu 3 menit<br>
+            5. Angkat mie dan tiriskan<br>
+            6. Masukkan bumbu dan aduk rata<br>
+            7. Mie siap disajikan
+          </p>
+        </div>
+      </div>
+
+      <!-- Flowchart -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Flowchart</h2>
+        <p class="materi-text">
+          Flowchart adalah diagram yang menggunakan simbol-simbol khusus untuk menggambarkan alur atau langkah-langkah dalam sebuah algoritma atau program. Flowchart membantu programmer merancang logika program sebelum menulis kode.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Simbol Flowchart:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>Oval (Terminal):</strong> Mulai dan Selesai program</li>
+          <li><strong>Persegi Panjang (Process):</strong> Aksi atau proses yang dilakukan</li>
+          <li><strong>Paralelogram (Input/Output):</strong> Masukan dan keluaran data</li>
+          <li><strong>Diamond (Decision):</strong> Keputusan ya/tidak atau kondisi</li>
+          <li><strong>Arrow (Flow):</strong> Arah alur program</li>
+          <li><strong>Lingkaran (Connector):</strong> Menghubungkan bagian yang terpisah</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">📊 Contoh Flowchart: Menentukan Bilangan Ganjil/Genap</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Algoritma:</strong><br>
+            1. <strong>Mulai</strong> (Oval)<br>
+            2. <strong>Input:</strong> Masukkan bilangan X (Paralelogram)<br>
+            3. <strong>Proses:</strong> Hitung X MOD 2 (Persegi)<br>
+            4. <strong>Keputusan:</strong> Apakah X MOD 2 = 0? (Diamond)<br>
+            5. <strong>Ya:</strong> Tampilkan "Bilangan Genap" → Selesai<br>
+            6. <strong>Tidak:</strong> Tampilkan "Bilangan Ganjil" → Selesai
+          </p>
+        </div>
+      </div>
+
+      <!-- Pseudocode -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Pseudocode</h2>
+        <p class="materi-text">
+          Pseudocode adalah cara menulis algoritma menggunakan bahasa yang mirip kode program tapi lebih sederhana dan mudah dipahami manusia. Pseudocode tidak perlu mengikuti sintaks bahasa pemrograman tertentu, fokus pada logika algoritma.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Aturan Pseudocode:</h3>
+        
+        <ul class="materi-list">
+          <li>Gunakan kata-kata sederhana dan jelas</li>
+          <li>Setiap langkah ditulis dalam satu baris</li>
+          <li>Gunakan indentasi untuk struktur bersarang</li>
+          <li>Gunakan kata kunci: IF, THEN, ELSE, FOR, WHILE, dll</li>
+          <li>Fokus pada logika, bukan sintaks</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">📝 Contoh Pseudocode</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Menghitung Luas Lingkaran:</strong><br>
+            <pre style="background: var(--dark-bg-primary); color: var(--dark-text-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto;"><code>ALGORITMA LuasLingkaran
+DEKLARASI
+  r : real
+  luas : real
+  phi : real = 3.14
+
+MULAI
+  OUTPUT "Masukkan jari-jari: "
+  INPUT r
+  
+  luas ← phi * r * r
+  
+  OUTPUT "Luas lingkaran = ", luas
+SELESAI</code></pre>
+          </p>
+        </div>
+      </div>
+
+      <!-- Variabel -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Variabel</h2>
+        <p class="materi-text">
+          Variabel adalah tempat penyimpanan data dalam memori komputer yang nilainya dapat berubah selama program berjalan. Variabel memiliki nama (identifier) dan tipe data (integer, string, boolean, float, dll).
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Tipe Data Dasar:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>Integer (int):</strong> Bilangan bulat (..., -2, -1, 0, 1, 2, ...)</li>
+          <li><strong>Float/Double:</strong> Bilangan desimal (3.14, 2.5, -0.5)</li>
+          <li><strong>String:</strong> Teks atau karakter ("Hello", "Nama", "123")</li>
+          <li><strong>Boolean:</strong> Logika TRUE atau FALSE</li>
+          <li><strong>Character (char):</strong> Satu karakter ('A', 'b', '5')</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">💾 Contoh Deklarasi Variabel</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Python:</strong><br>
+            <pre style="background: var(--dark-bg-primary); color: var(--dark-text-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto;"><code>nama = "Andi"           # String
+umur = 16               # Integer
+tinggi = 165.5          # Float
+is_siswa = True         # Boolean
+nilai_matematika = 85  # Integer</code></pre>
+            
+            <strong>Java:</strong><br>
+            <pre style="background: var(--dark-bg-primary); color: var(--dark-text-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto;"><code>String nama = "Andi";
+int umur = 16;
+double tinggi = 165.5;
+boolean isSiswa = true;
+int nilaiMatematika = 85;</code></pre>
+          </p>
+        </div>
+      </div>
+
+      <!-- Percabangan -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Percabangan (Branching)</h2>
+        <p class="materi-text">
+          Percabangan adalah struktur kontrol yang memungkinkan program mengambil keputusan berdasarkan kondisi. Jika kondisi terpenuhi, jalankan satu blok kode, jika tidak, jalankan blok lainnya.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Jenis Percabangan:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>IF:</strong> Eksekusi jika kondisi TRUE</li>
+          <li><strong>IF-ELSE:</strong> Eksekusi salah satu dari dua kondisi</li>
+          <li><strong>IF-ELSE IF-ELSE:</strong> Multiple kondisi</li>
+          <li><strong>SWITCH-CASE:</strong> Multiple pilihan berdasarkan nilai</li>
+          <li><strong>Nested IF:</strong> Percabangan di dalam percabangan</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🔀 Contoh Percabangan IF-ELSE</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Pseudocode:</strong><br>
+            <pre style="background: var(--dark-bg-primary); color: var(--dark-text-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto;"><code>INPUT nilai
+IF nilai >= 90 THEN
+  OUTPUT "Nilai A"
+ELSE IF nilai >= 80 THEN
+  OUTPUT "Nilai B"
+ELSE IF nilai >= 70 THEN
+  OUTPUT "Nilai C"
+ELSE IF nilai >= 60 THEN
+  OUTPUT "Nilai D"
+ELSE
+  OUTPUT "Nilai E"
+END IF</code></pre>
+            
+            <strong>Python:</strong><br>
+            <pre style="background: var(--dark-bg-primary); color: var(--dark-text-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto;"><code>nilai = int(input("Masukkan nilai: "))
+
+if nilai >= 90:
+    print("Nilai A")
+elif nilai >= 80:
+    print("Nilai B")
+elif nilai >= 70:
+    print("Nilai C")
+elif nilai >= 60:
+    print("Nilai D")
+else:
+    print("Nilai E")</code></pre>
+          </p>
+        </div>
+      </div>
+
+      <!-- Perulangan -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Perulangan (Loop)</h2>
+        <p class="materi-text">
+          Perulangan (loop) adalah struktur kontrol yang digunakan untuk menjalankan serangkaian perintah yang sama secara berulang kali. Perulangan membuat program lebih efisien karena tidak perlu menulis kode yang sama berulang kali.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Jenis Perulangan:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>FOR Loop:</strong> Jumlah perulangan sudah diketahui</li>
+          <li><strong>WHILE Loop:</strong> Berulang selama kondisi TRUE</li>
+          <li><strong>DO-WHILE Loop:</strong> Minimal 1x eksekusi, lalu cek kondisi</li>
+          <li><strong>FOREACH Loop:</strong> Melalui setiap elemen dalam collection</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🔄 Contoh Perulangan FOR</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Menampilkan angka 1 sampai 10:</strong><br>
+            <pre style="background: var(--dark-bg-primary); color: var(--dark-text-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto;"><code># Python
+for i in range(1, 11):
+    print(i)
+
+# Output: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10</code></pre>
+            
+            <strong>WHILE Loop - Menghitung mundur:</strong><br>
+            <pre style="background: var(--dark-bg-primary); color: var(--dark-text-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto;"><code># Python
+count = 10
+while count > 0:
+    print(count)
+    count = count - 1
+print("Go!")
+
+# Output: 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, Go!</code></pre>
+          </p>
+        </div>
+      </div>
+
+      <!-- Contoh Program -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Contoh Program Sederhana</h2>
+        <p class="materi-text">
+          Mari kita lihat contoh program lengkap yang menggunakan variabel, percabangan, dan perulangan:
+        </p>
+        
+        <div class="contoh-box">
+          <div class="contoh-title">💻 Program: Menghitung Nilai Rata-rata</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <pre style="background: var(--dark-bg-primary); color: var(--dark-text-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto;"><code># Program menghitung rata-rata nilai siswa
+# DILLABELAJAR.ID
+
+# Input jumlah siswa
+jumlah_siswa = int(input("Masukkan jumlah siswa: "))
+
+# Inisialisasi variabel
+total_nilai = 0
+
+# Perulangan untuk input nilai
+for i in range(jumlah_siswa):
+    nilai = float(input(f"Nilai siswa ke-{i+1}: "))
+    total_nilai = total_nilai + nilai
+
+# Hitung rata-rata
+rata_rata = total_nilai / jumlah_siswa
+
+# Percabangan untuk menentukan grade
+if rata_rata >= 90:
+    grade = "A"
+elif rata_rata >= 80:
+    grade = "B"
+elif rata_rata >= 70:
+    grade = "C"
+elif rata_rata >= 60:
+    grade = "D"
+else:
+    grade = "E"
+
+# Output
+print(f"\nRata-rata nilai: {rata_rata:.2f}")
+print(f"Grade: {grade}")</code></pre>
+          </p>
+        </div>
+      </div>
+
+      <!-- Ringkasan -->
+      <div class="ringkasan-box reveal">
+        <h3 class="ringkasan-title">📋 Ringkasan Bab 5</h3>
+        <p class="materi-text" style="margin-bottom: 0;">
+          Algoritma dan pemrograman adalah dasar dari komputer science:<br><br>
+          1. <strong>Algoritma:</strong> Langkah-langkah terstruktur untuk menyelesaikan masalah<br>
+          2. <strong>Flowchart:</strong> Diagram visual algoritma dengan simbol khusus<br>
+          3. <strong>Pseudocode:</strong> Deskripsi algoritma dalam bahasa mirip kode<br>
+          4. <strong>Variabel:</strong> Tempat penyimpanan data dengan tipe (int, float, string, boolean)<br>
+          5. <strong>Percabangan:</strong> IF, IF-ELSE, SWITCH untuk keputusan<br>
+          6. <strong>Perulangan:</strong> FOR, WHILE, DO-WHILE untuk mengulang aksi<br><br>
+          Pemrograman adalah implementasi algoritma dalam bahasa yang dapat dijalankan komputer.
+        </p>
+      </div>
+
+      <!-- Poin Penting -->
+      <div class="poin-penting reveal">
+        <h3 class="poin-penting-title">⭐ Poin Penting</h3>
+        <ul class="materi-list">
+          <li>Algoritma = langkah-langkah terstruktur untuk menyelesaikan masalah</li>
+          <li>Flowchart menggunakan simbol: oval, persegi, diamond, parallelogram</li>
+          <li>Pseudocode fokus pada logika, bukan sintaks bahasa pemrograman</li>
+          <li>Variabel adalah tempat penyimpanan data yang bisa berubah</li>
+          <li>Tipe data: integer, float, string, boolean, character</li>
+          <li>Percabangan: IF, IF-ELSE, IF-ELSE IF-ELSE, SWITCH</li>
+          <li>Perulangan: FOR (jumlah diketahui), WHILE (kondisi), DO-WHILE (minimal 1x)</li>
+          <li>Program = implementasi algoritma dalam bahasa pemrograman</li>
+        </ul>
+      </div>
+
+      <!-- Navigation Buttons -->
+      <div class="navigation-buttons reveal">
+        <a href="materi-bab4.html" class="nav-button">
+          ← Bab Sebelumnya: Analisis Data
+        </a>
+        <a href="materi-bab6.html" class="nav-button">
+          Bab Selanjutnya: Dampak Sosial Informatika →
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">DILLABELAJAR.ID</div>
+      <p class="footer-text">Platform pembelajaran Informatika Kelas XI SMA</p>
+      <p class="footer-text">Belajar Yuk Biar Masa Depan Cerah</p>
+      <div class="footer-copyright">
+        <p>&copy; 2026 DILLABELAJAR.ID. All rights reserved.</p>
+        <p style="margin-top: 0.5rem;">Dibuat dengan ❤️ untuk siswa SMA Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

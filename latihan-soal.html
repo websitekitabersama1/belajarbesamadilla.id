@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Latihan Soal Informatika Kelas XI SMA - 30 soal pilihan ganda dengan timer, progress bar, dan nilai otomatis.">
+  <meta name="keywords" content="latihan soal, informatika, kelas 11, SMA, quiz, tryout, pilihan ganda">
+  <meta name="author" content="DILLABELAJAR.ID">
+  <title>Latihan Soal - Informatika Kelas XI | DILLABELAJAR.ID</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Animated Background -->
+  <div class="animated-bg">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">DILLABELAJAR.ID</a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Beranda</a></li>
+        <li><a href="index.html#materi" class="nav-link">Materi</a></li>
+        <li><a href="latihan-soal.html" class="nav-link active">Latihan Soal</a></li>
+        <li><a href="pembahasan-soal.html" class="nav-link">Pembahasan Soal</a></li>
+      </ul>
+
+      <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      
+      <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Quiz Hero -->
+  <section class="materi-hero">
+    <div class="materi-hero-content">
+      <span class="materi-badge">📝 Latihan Soal Interaktif</span>
+      <h1 class="materi-title">30 Soal Informatika Kelas XI</h1>
+      <p class="materi-description">Uji pemahamanmu dengan 30 soal pilihan ganda. Waktu: 30 menit. Soal dan pilihan jawaban akan diacak secara otomatis.</p>
+    </div>
+  </section>
+
+  <!-- Quiz Container -->
+  <div class="container">
+    <div class="quiz-container">
+      
+      <!-- Quiz Header -->
+      <div class="quiz-header reveal">
+        <div class="quiz-info">
+          <div class="quiz-timer">
+            ⏱️ <span id="timer">30:00</span>
+          </div>
+          <div class="quiz-progress">
+            <div class="quiz-progress-text">
+              <span>Progress:</span>
+              <span id="progress-text">0/30 soal</span>
+            </div>
+            <div class="quiz-progress-bar">
+              <div class="quiz-progress-fill" id="progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Question Card -->
+      <div class="quiz-question-card reveal" id="question-card">
+        <span class="question-number" id="question-number">Soal 1 dari 30</span>
+        <h3 class="question-text" id="question-text">Loading question...</h3>
+        <div class="options-grid" id="options-grid">
+          <!-- Options will be dynamically generated -->
+        </div>
+      </div>
+
+      <!-- Quiz Controls -->
+      <div class="quiz-controls reveal" id="quiz-controls">
+        <button class="quiz-button" id="prev-button" disabled>
+          ← Sebelumnya
+        </button>
+        <button class="quiz-button" id="next-button">
+          Selanjutnya →
+        </button>
+        <button class="quiz-button" id="submit-button" style="display: none; background: linear-gradient(135deg, #10B981 0%, #059669 100%);">
+          ✓ Kirim Jawaban
+        </button>
+      </div>
+
+      <!-- Quiz Result -->
+      <div class="quiz-result" id="quiz-result" style="display: none;">
+        <h2 style="font-size: 2rem; margin-bottom: 1rem;">🎯 Hasil Kamu</h2>
+        <div class="result-score" id="result-score">0/30</div>
+        <p class="result-message" id="result-message">Loading...</p>
+        <button class="quiz-button" id="retry-button" style="margin-top: 2rem;">
+          🔄 Coba Lagi
+        </button>
+        <a href="pembahasan-soal.html" class="quiz-button" style="margin-top: 1rem; background: var(--gradient-secondary); text-decoration: none; display: inline-flex;">
+          📚 Lihat Pembahasan
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">DILLABELAJAR.ID</div>
+      <p class="footer-text">Platform pembelajaran Informatika Kelas XI SMA</p>
+      <p class="footer-text">Belajar Yuk Biar Masa Depan Cerah</p>
+      <div class="footer-copyright">
+        <p>&copy; 2026 DILLABELAJAR.ID. All rights reserved.</p>
+        <p style="margin-top: 0.5rem;">Dibuat dengan ❤️ untuk siswa SMA Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/quiz.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Materi Sistem Komputer - Informatika Kelas XI SMA. Pelajari hardware, software, brainware, CPU, RAM, dan storage.">
+  <meta name="keywords" content="sistem komputer, hardware, software, CPU, RAM, storage, informatika kelas 11">
+  <meta name="author" content="DILLABELAJAR.ID">
+  <title>BAB 2 - Sistem Komputer | DILLABELAJAR.ID</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Animated Background -->
+  <div class="animated-bg">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">DILLABELAJAR.ID</a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Beranda</a></li>
+        <li><a href="materi.html" class="nav-link">Materi</a></li>
+        <li><a href="latihan-soal.html" class="nav-link">Latihan Soal</a></li>
+        <li><a href="pembahasan-soal.html" class="nav-link">Pembahasan Soal</a></li>
+      </ul>
+
+      <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      
+      <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Materi Hero -->
+  <section class="materi-hero">
+    <div class="materi-hero-content">
+      <span class="materi-badge">📖 Bab 2 dari 6</span>
+      <h1 class="materi-title">Sistem Komputer</h1>
+      <p class="materi-description">Mengenal komponen hardware, software, brainware, dan cara kerja komputer secara lengkap</p>
+    </div>
+  </section>
+
+  <!-- Materi Content -->
+  <div class="container">
+    <div class="materi-content">
+      
+      <!-- Progress Belajar -->
+      <div class="reveal">
+        <div class="progress-container">
+          <div class="progress-bar" data-progress="33" style="width: 0%"></div>
+        </div>
+        <p style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem;">Progress Belajar: 33% (Bab 2 dari 6)</p>
+      </div>
+
+      <!-- Pengertian -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Apa itu Sistem Komputer?</h2>
+        <p class="materi-text">
+          Sistem komputer adalah keseluruhan komponen yang bekerja bersama untuk memproses data menjadi informasi. Sistem komputer terdiri dari 3 komponen utama: Hardware, Software, dan Brainware (pengguna).
+        </p>
+        
+        <div class="contoh-box">
+          <div class="contoh-title">💡 Analogi Sederhana</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            Bayangkan sistem komputer seperti membuat kopi:<br>
+            • <strong>Hardware:</strong> Mesin kopi, cangkir, biji kopi (perangkat fisik)<br>
+            • <strong>Software:</strong> Resep membuat kopi (program instruksi)<br>
+            • <strong>Brainware:</strong> Barista yang mengoperasikan (pengguna)
+          </p>
+        </div>
+      </div>
+
+      <!-- Hardware -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Hardware (Perangkat Keras)</h2>
+        <p class="materi-text">
+          Hardware adalah komponen fisik komputer yang dapat diraba dan dilihat. Hardware merupakan wadah untuk menjalankan software dan tempat untuk memasukkan data.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Jenis-jenis Hardware:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>Input Devices:</strong> Keyboard, mouse, scanner, microphone (untuk memasukkan data)</li>
+          <li><strong>Output Devices:</strong> Monitor, printer, speaker (untuk menampilkan hasil)</li>
+          <li><strong>Processing Devices:</strong> CPU (otak komputer yang memproses data)</li>
+          <li><strong>Storage Devices:</strong> Hard disk, SSD, flash disk (untuk menyimpan data)</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🖥️ Contoh Hardware Umum</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            • <strong>Monitor:</strong> Layar untuk menampilkan output<br>
+            • <strong>Keyboard:</strong> Untuk mengetik input<br>
+            • <strong>Mouse:</strong> Untuk navigasi dan kontrol<br>
+            • <strong>Printer:</strong> Untuk mencetak dokumen<br>
+            • <strong>Webcam:</strong> Untuk video call dan recording
+          </p>
+        </div>
+      </div>
+
+      <!-- Software -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Software (Perangkat Lunak)</h2>
+        <p class="materi-text">
+          Software adalah kumpulan instruksi atau program yang dijalankan oleh komputer untuk melakukan tugas tertentu. Software tidak dapat diraba secara fisik, hanya dapat diinstall dan dijalankan.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Jenis-jenis Software:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>System Software:</strong> Operating System (Windows, macOS, Linux), utility programs</li>
+          <li><strong>Application Software:</strong> Microsoft Word, Excel, PowerPoint, browser, game</li>
+          <li><strong>Programming Software:</strong> Compiler, interpreter, IDE (Visual Studio Code, PyCharm)</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">💻 Contoh Software Populer</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            • <strong>Operating System:</strong> Windows 11, macOS, Ubuntu Linux<br>
+            • <strong>Office Suite:</strong> Microsoft Office, Google Workspace<br>
+            • <strong>Browser:</strong> Chrome, Firefox, Edge<br>
+            • <strong>Media Player:</strong> VLC, Windows Media Player<br>
+            • <strong>Antivirus:</strong> Windows Defender, Norton, McAfee
+          </p>
+        </div>
+      </div>
+
+      <!-- Brainware -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Brainware (Pengguna)</h2>
+        <p class="materi-text">
+          Brainware adalah manusia yang mengoperasikan dan mengendalikan komputer. Tanpa brainware, hardware dan software tidak dapat berfungsi dengan optimal. Brainware memiliki peran penting dalam menginput data, mengendalikan sistem, dan menginterpretasikan output.
+        </p>
+        
+        <ul class="materi-list">
+          <li><strong>Operator:</strong> Orang yang mengoperasikan komputer sehari-hari</li>
+          <li><strong>Programmer:</strong> Orang yang menulis kode dan membuat software</li>
+          <li><strong>System Analyst:</strong> Orang yang menganalisis kebutuhan sistem</li>
+          <li><strong>Administrator:</strong> Orang yang mengelola dan merawat sistem komputer</li>
+        </ul>
+      </div>
+
+      <!-- CPU -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">CPU (Central Processing Unit)</h2>
+        <p class="materi-text">
+          CPU adalah otak dari komputer yang bertanggung jawab untuk mengeksekusi instruksi-instruksi program. CPU melakukan operasi aritmatika, logika, kontrol, dan input/output.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Komponen CPU:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>ALU (Arithmetic Logic Unit):</strong> Melakukan operasi matematika dan logika</li>
+          <li><strong>CU (Control Unit):</strong> Mengendalikan dan mengoordinasikan semua komponen</li>
+          <li><strong>Registers:</strong> Penyimpanan data sementara berkecepatan tinggi</li>
+          <li><strong>Cache:</strong> Memori kecil untuk akses data yang sering digunakan</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">⚡ Fungsi CPU</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            • Mengeksekusi instruksi program<br>
+            • Melakukan perhitungan matematika (tambah, kurang, kali, bagi)<br>
+            • Membuat keputusan logika (jika...maka...)<br>
+            • Mengendalikan aliran data antar komponen<br>
+            • Mengelola eksekusi program secara berurutan
+          </p>
+        </div>
+      </div>
+
+      <!-- RAM -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">RAM (Random Access Memory)</h2>
+        <p class="materi-text">
+          RAM adalah memori sementara yang digunakan untuk menyimpan data yang sedang diproses oleh CPU. RAM bersifat volatile, artinya datanya akan hilang ketika komputer dimatikan.
+        </p>
+        
+        <ul class="materi-list">
+          <li><strong>Volatile:</strong> Data hilang saat power dimatikan</li>
+          <li><strong>Cepat:</strong> Kecepatan akses sangat tinggi (nanoseconds)</li>
+          <li><strong>Sementara:</strong> Hanya menyimpan data yang sedang diproses</li>
+          <li><strong>Kapasitas:</strong> Umumnya 4GB, 8GB, 16GB, 32GB, atau lebih</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">📊 Perbandingan Kapasitas RAM</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            • <strong>4GB:</strong> Cukup untuk browsing dan office<br>
+            • <strong>8GB:</strong> Recommended untuk penggunaan umum<br>
+            • <strong>16GB:</strong> Bagus untuk gaming dan editing<br>
+            • <strong>32GB+:</strong> Untuk profesional dan heavy multitasking
+          </p>
+        </div>
+      </div>
+
+      <!-- Storage -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Storage (Penyimpanan)</h2>
+        <p class="materi-text">
+          Storage adalah komponen untuk menyimpan data secara permanen. Berbeda dengan RAM, storage bersifat non-volatile, artinya data tetap tersimpan meskipun komputer dimatikan.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Jenis Storage:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>HDD (Hard Disk Drive):</strong> Teknologi lama, harga murah, kecepatan lambat, kapasitas besar</li>
+          <li><strong>SSD (Solid State Drive):</strong> Teknologi baru, harga lebih mahal, kecepatan sangat cepat, lebih tahan banting</li>
+          <li><strong>Flash Drive:</strong> Portabel, kapasitas kecil-menengah, mudah dibawa</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">💾 Perbandingan HDD vs SSD</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>HDD:</strong><br>
+            • Kecepatan: 100-160 MB/s<br>
+            • Harga: Lebih murah per GB<br>
+            • Umur: 3-5 tahun<br>
+            • Cocok untuk: Storage massal<br><br>
+            <strong>SSD:</strong><br>
+            • Kecepatan: 500-3500 MB/s (5-20x lebih cepat!)<br>
+            • Harga: Lebih mahal per GB<br>
+            • Umur: 5-10 tahun<br>
+            • Cocok untuk: OS dan aplikasi
+          </p>
+        </div>
+      </div>
+
+      <!-- Cara Kerja Komputer -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Cara Kerja Komputer</h2>
+        <p class="materi-text">
+          Komputer bekerja melalui siklus Fetch-Decode-Execute yang berulang-ulang miliaran kali per detik:
+        </p>
+        
+        <ul class="materi-list">
+          <li><strong>Fetch (Ambil):</strong> CPU mengambil instruksi dari memori</li>
+          <li><strong>Decode (Dekode):</strong> CPU memahami instruksi apa yang harus dilakukan</li>
+          <li><strong>Execute (Eksekusi):</strong> CPU menjalankan instruksi tersebut</li>
+          <li><strong>Store (Simpan):</strong> Hasil disimpan kembali ke memori</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🔄 Siklus Fetch-Decode-Execute</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            1. <strong>Fetch:</strong> Ambil instruksi "tambah angka 5 dan 3"<br>
+            2. <strong>Decode:</strong> Paham bahwa perlu melakukan operasi penjumlahan<br>
+            3. <strong>Execute:</strong> Lakukan perhitungan 5 + 3 = 8<br>
+            4. <strong>Store:</strong> Simpan hasil (8) di memori<br><br>
+            Siklus ini berulang billions of times per second!
+          </p>
+        </div>
+      </div>
+
+      <!-- Ringkasan -->
+      <div class="ringkasan-box reveal">
+        <h3 class="ringkasan-title">📋 Ringkasan Bab 2</h3>
+        <p class="materi-text" style="margin-bottom: 0;">
+          Sistem komputer terdiri dari 3 komponen utama:<br><br>
+          1. <strong>Hardware</strong> - Perangkat fisik (CPU, RAM, Storage, Input/Output devices)<br>
+          2. <strong>Software</strong> - Program yang dijalankan (OS, aplikasi, programming tools)<br>
+          3. <strong>Brainware</strong> - Pengguna yang mengoperasikan<br><br>
+          CPU adalah otak komputer, RAM adalah memori sementara, dan Storage adalah memori permanen untuk menyimpan data.
+        </p>
+      </div>
+
+      <!-- Poin Penting -->
+      <div class="poin-penting reveal">
+        <h3 class="poin-penting-title">⭐ Poin Penting</h3>
+        <ul class="materi-list">
+          <li>Sistem komputer = Hardware + Software + Brainware</li>
+          <li>Hardware adalah perangkat fisik yang dapat diraba</li>
+          <li>Software adalah program yang dijalankan komputer</li>
+          <li>CPU (Central Processing Unit) adalah otak komputer</li>
+          <li>RAM adalah memori sementara (volatile)</li>
+          <li>Storage adalah memori permanen (non-volatile)</li>
+          <li>SSD jauh lebih cepat daripada HDD</li>
+          <li>Komputer bekerja dengan siklus Fetch-Decode-Execute</li>
+        </ul>
+      </div>
+
+      <!-- Navigation Buttons -->
+      <div class="navigation-buttons reveal">
+        <a href="materi-bab1.html" class="nav-button">
+          ← Bab Sebelumnya: Berpikir Komputasional
+        </a>
+        <a href="materi-bab3.html" class="nav-button">
+          Bab Selanjutnya: Jaringan Komputer →
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">DILLABELAJAR.ID</div>
+      <p class="footer-text">Platform pembelajaran Informatika Kelas XI SMA</p>
+      <p class="footer-text">Belajar Yuk Biar Masa Depan Cerah</p>
+      <div class="footer-copyright">
+        <p>&copy; 2026 DILLABELAJAR.ID. All rights reserved.</p>
+        <p style="margin-top: 0.5rem;">Dibuat dengan ❤️ untuk siswa SMA Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Materi Jaringan Komputer dan Internet - Informatika Kelas XI SMA. Pelajari jenis jaringan, topologi, router, switch, dan keamanan jaringan.">
+  <meta name="keywords" content="jaringan komputer, internet, router, switch, topologi jaringan, informatika kelas 11">
+  <meta name="author" content="DILLABELAJAR.ID">
+  <title>BAB 3 - Jaringan Komputer dan Internet | DILLABELAJAR.ID</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Animated Background -->
+  <div class="animated-bg">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">DILLABELAJAR.ID</a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Beranda</a></li>
+        <li><a href="materi.html" class="nav-link">Materi</a></li>
+        <li><a href="latihan-soal.html" class="nav-link">Latihan Soal</a></li>
+        <li><a href="pembahasan-soal.html" class="nav-link">Pembahasan Soal</a></li>
+      </ul>
+
+      <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+      
+      <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Materi Hero -->
+  <section class="materi-hero">
+    <div class="materi-hero-content">
+      <span class="materi-badge">📖 Bab 3 dari 6</span>
+      <h1 class="materi-title">Jaringan Komputer dan Internet</h1>
+      <p class="materi-description">Memahami jaringan komputer, jenis jaringan, topologi, internet, dan keamanan jaringan</p>
+    </div>
+  </section>
+
+  <!-- Materi Content -->
+  <div class="container">
+    <div class="materi-content">
+      
+      <!-- Progress Belajar -->
+      <div class="reveal">
+        <div class="progress-container">
+          <div class="progress-bar" data-progress="50" style="width: 0%"></div>
+        </div>
+        <p style="text-align: center; color: var(--text-secondary); margin-bottom: 3rem;">Progress Belajar: 50% (Bab 3 dari 6)</p>
+      </div>
+
+      <!-- Pengertian Jaringan -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Apa itu Jaringan Komputer?</h2>
+        <p class="materi-text">
+          Jaringan komputer adalah sistem yang menghubungkan dua atau lebih komputer dan perangkat lain untuk berbagi resources (sumber daya) seperti file, printer, dan koneksi internet. Jaringan memungkinkan komunikasi dan pertukaran data antar perangkat.
+        </p>
+        
+        <div class="contoh-box">
+          <div class="contoh-title">🌐 Contoh Jaringan Komputer</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            • <strong>Rumah:</strong> Laptop, HP, dan printer terhubung ke WiFi<br>
+            • <strong>Sekolah:</strong> Semua komputer guru dan siswa terhubung ke jaringan sekolah<br>
+            • <strong>Kantor:</strong> Komputer karyawan berbagi file dan printer<br>
+            • <strong>Internet:</strong> Jaringan komputer global yang menghubungkan seluruh dunia
+          </p>
+        </div>
+      </div>
+
+      <!-- Jenis Jaringan -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Jenis-jenis Jaringan</h2>
+        <p class="materi-text">
+          Jaringan komputer diklasifikasikan berdasarkan jangkauan wilayahnya:
+        </p>
+        
+        <ul class="materi-list">
+          <li><strong>LAN (Local Area Network):</strong> Jaringan area kecil (rumah, sekolah, kantor) hingga 1-5 km</li>
+          <li><strong>MAN (Metropolitan Area Network):</strong> Jaringan area kota (sejumlah LAN terhubung) hingga 50 km</li>
+          <li><strong>WAN (Wide Area Network):</strong> Jaringan area luas (negara/kontinen) seperti Internet</li>
+          <li><strong>PAN (Personal Area Network):</strong> Jaringan personal sangat kecil (Bluetooth, infrared) hingga 10 meter</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">📊 Perbandingan Jenis Jaringan</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>LAN:</strong><br>
+            • Jangkauan: 1-5 km<br>
+            • Kecepatan: Sangat tinggi (1 Gbps - 10 Gbps)<br>
+            • Contoh: Jaringan sekolah, kantor, rumah<br><br>
+            <strong>MAN:</strong><br>
+            • Jangkauan: 5-50 km<br>
+            • Kecepatan: Tinggi (100 Mbps - 1 Gbps)<br>
+            • Contoh: Jaringan kota, kampus universitas<br><br>
+            <strong>WAN:</strong><br>
+            • Jangkauan: 50 km - global<br>
+            • Kecepatan: Beragam (1 Mbps - 1 Gbps)<br>
+            • Contoh: Internet, jaringan antar kota
+          </p>
+        </div>
+      </div>
+
+      <!-- Topologi Jaringan -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Topologi Jaringan</h2>
+        <p class="materi-text">
+          Topologi jaringan adalah pola atau layout bagaimana perangkat dalam jaringan saling terhubung. Ada 4 topologi dasar:
+        </p>
+        
+        <ul class="materi-list">
+          <li><strong>Bus Topology:</strong> Semua komputer terhubung ke satu kabel utama (backbone)</li>
+          <li><strong>Star Topology:</strong> Semua komputer terhubung ke perangkat pusat (switch/hub)</li>
+          <li><strong>Ring Topology:</strong> Komputer terhubung membentuk lingkaran</li>
+          <li><strong>Mesh Topology:</strong> Setiap komputer terhubung ke komputer lain</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🔗 Kelebihan dan Kelemahan Topologi</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Bus:</strong><br>
+            • Kelebihan: Murah, sederhana<br>
+            • Kelemahan: Jika kabel putus, seluruh jaringan mati<br><br>
+            <strong>Star:</strong><br>
+            • Kelebihan: Mudah diatur, jika satu kabel putus tidak mempengaruhi lain<br>
+            • Kelemahan: Jika switch rusak, seluruh jaringan mati<br><br>
+            <strong>Ring:</strong><br>
+            • Kelebihan: Data mengalir dengan arah yang jelas<br>
+            • Kelemahan: Jika satu komputer putus, seluruh jaringan terganggu<br><br>
+            <strong>Mesh:</strong><br>
+            • Kelebihan: Sangat andal, banyak jalur alternatif<br>
+            • Kelemahan: Mahal, rumit, banyak kabel
+          </p>
+        </div>
+      </div>
+
+      <!-- Internet -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Internet</h2>
+        <p class="materi-text">
+          Internet adalah jaringan komputer global yang menghubungkan miliaran perangkat di seluruh dunia. Internet menggunakan protokol TCP/IP untuk komunikasi antar perangkat.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Layanan Internet:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>WWW (World Wide Web):</strong> Sistem informasi yang berisi halaman-halaman web</li>
+          <li><strong>Email:</strong> Surat elektronik untuk komunikasi</li>
+          <li><strong>FTP (File Transfer Protocol):</strong> Transfer file antar komputer</li>
+          <li><strong>VoIP (Voice over IP):</strong> Telepon melalui internet (WhatsApp, Zoom)</li>
+          <li><strong>Streaming:</strong> Video dan audio secara real-time (YouTube, Netflix)</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🌍 Cara Internet Bekerja</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            1. Kamu membuka browser dan mengetik www.google.com<br>
+            2. Browser mengirim request ke DNS Server untuk menerjemahkan nama domain menjadi IP address<br>
+            3. Request dikirim melalui router-router hingga mencapai server Google<br>
+            4. Server Google mengirimkan halaman web kembali<br>
+            5. Halaman web ditampilkan di browser kamu<br><br>
+            Semua ini terjadi dalam hitungan milidetik!
+          </p>
+        </div>
+      </div>
+
+      <!-- Router -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Router</h2>
+        <p class="materi-text">
+          Router adalah perangkat jaringan yang berfungsi menghubungkan jaringan yang berbeda dan meneruskan data paket antar jaringan. Router menentukan jalur terbaik untuk mengirimkan data berdasarkan alamat IP.
+        </p>
+        
+        <ul class="materi-list">
+          <li><strong>Menghubungkan jaringan:</strong> LAN ke Internet, atau LAN ke LAN</li>
+          <li><strong>Routing:</strong> Menentukan jalur terbaik untuk data</li>
+          <li><strong>IP Address Assignment:</strong> Memberikan alamat IP ke perangkat</li>
+          <li><strong>NAT (Network Address Translation):</strong> Membagi satu IP publik ke banyak perangkat</li>
+          <li><strong>Firewall:</strong> Melindungi jaringan dari ancaman eksternal</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">📡 Fungsi Router di Rumah</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            • Menghubungkan semua perangkat rumah (HP, laptop, smart TV) ke internet<br>
+            • Membagi koneksi internet menjadi WiFi untuk perangkat wireless<br>
+            • Melindungi perangkat dari serangan internet dengan firewall<br>
+            • Mengelola trafik data agar semua perangkat mendapatkan koneksi yang stabil
+          </p>
+        </div>
+      </div>
+
+      <!-- Switch -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Switch</h2>
+        <p class="materi-text">
+          Switch adalah perangkat yang berfungsi untuk menyambungkan perangkat-perangkat dalam jaringan lokal (LAN). Switch membaca alamat MAC dan meneruskan data hanya ke perangkat tujuan, sehingga lebih efisien dibanding hub.
+        </p>
+        
+        <ul class="materi-list">
+          <li><strong>Smart Forwarding:</strong> Hanya kirim data ke perangkat yang dituju</li>
+          <li><strong>Mengurangi Traffic:</strong> Lebih efisien karena tidak menyiarkan ke semua port</li>
+          <li><strong>Multiple Segments:</strong> Dapat membagi jaringan menjadi segment-segment</li>
+          <li><strong>Full-Duplex:</strong> Dapat mengirim dan menerima data secara bersamaan</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🔌 Switch vs Hub</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            <strong>Hub:</strong><br>
+            • Menyiarkan data ke SEMUA perangkat<br>
+            • Menghasilkan banyak traffic<br>
+            • Lebih lambat dan tidak efisien<br>
+            • Harga murah<br><br>
+            <strong>Switch:</strong><br>
+            • Hanya kirim ke perangkat TUJUAN<br>
+            • Traffic terkontrol<br>
+            • Lebih cepat dan efisien<br>
+            • Harga lebih mahal tapi worth it
+          </p>
+        </div>
+      </div>
+
+      <!-- Keamanan Jaringan -->
+      <div class="materi-section reveal">
+        <h2 class="materi-section-title">Keamanan Jaringan</h2>
+        <p class="materi-text">
+          Keamanan jaringan adalah upaya melindungi jaringan komputer dari ancaman, serangan, dan akses yang tidak sah. Keamanan jaringan sangat penting mengingat semakin banyak ancaman digital saat ini.
+        </p>
+        
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Ancaman Keamanan Jaringan:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>Virus dan Malware:</strong> Program berbahaya yang dapat merusak sistem</li>
+          <li><strong>Phishing:</strong> Penipuan untuk mendapatkan data sensitif</li>
+          <li><strong>Hacking:</strong> Akses tidak sah ke sistem atau jaringan</li>
+          <li><strong>DDoS (Distributed Denial of Service):</strong> Serangan untuk membuat server down</li>
+          <li><strong>Man-in-the-Middle:</strong> Penyadapan komunikasi antar dua pihak</li>
+        </ul>
+
+        <h3 style="font-size: 1.5rem; font-weight: 700; margin: 2rem 0 1rem; color: var(--text-primary);">Cara Melindungi Jaringan:</h3>
+        
+        <ul class="materi-list">
+          <li><strong>Firewall:</strong> Filter traffic yang masuk dan keluar</li>
+          <li><strong>Encryption:</strong> Enkripsi data agar tidak bisa dibaca jika dicuri</li>
+          <li><strong>Strong Password:</strong> Password yang sulit ditebak</li>
+          <li><strong>VPN (Virtual Private Network):</strong> Koneksi aman melalui internet</li>
+          <li><strong>Regular Updates:</strong> Update software dan security patch</li>
+          <li><strong>Antivirus:</strong> Software untuk mendeteksi dan menghapus malware</li>
+        </ul>
+
+        <div class="contoh-box">
+          <div class="contoh-title">🔒 Tips Keamanan Jaringan</div>
+          <p class="materi-text" style="margin-bottom: 0;">
+            1. Gunakan password WiFi yang kuat dan unik<br>
+            2. Aktifkan enkripsi WPA3 pada router<br>
+            3. Jangan bagikan password WiFi kepada orang asing<br>
+            4. Update firmware router secara berkala<br>
+            5. Gunakan firewall di semua perangkat<br>
+            6. Hindari menggunakan WiFi publik untuk transaksi sensitif<br>
+            7. Aktifkan two-factor authentication (2FA)
+          </p>
+        </div>
+      </div>
+
+      <!-- Ringkasan -->
+      <div class="ringkasan-box reveal">
+        <h3 class="ringkasan-title">📋 Ringkasan Bab 3</h3>
+        <p class="materi-text" style="margin-bottom: 0;">
+          Jaringan komputer menghubungkan perangkat untuk berbagi resources:<br><br>
+          1. <strong>Jenis Jaringan:</strong> LAN (area kecil), MAN (area kota), WAN (area luas), PAN (personal)<br>
+          2. <strong>Topologi:</strong> Bus, Star, Ring, Mesh<br>
+          3. <strong>Internet:</strong> Jaringan global dengan protokol TCP/IP<br>
+          4. <strong>Router:</strong> Menghubungkan jaringan yang berbeda<br>
+          5. <strong>Switch:</strong> Menyambungkan perangkat dalam LAN<br>
+          6. <strong>Keamanan:</strong> Firewall, encryption, VPN, strong password<br><br>
+          Teknologi jaringan adalah fondasi komunikasi digital modern.
+        </p>
+      </div>
+
+      <!-- Poin Penting -->
+      <div class="poin-penting reveal">
+        <h3 class="poin-penting-title">⭐ Poin Penting</h3>
+        <ul class="materi-list">
+          <li>Jaringan komputer menghubungkan perangkat untuk berbagi resources</li>
+          <li>LAN untuk area kecil, MAN untuk kota, WAN untuk luas</li>
+          <li>Topologi Star adalah yang paling umum digunakan</li>
+          <li>Router menghubungkan jaringan yang berbeda</li>
+          <li>Switch lebih efisien daripada hub karena smart forwarding</li>
+          <li>Internet menggunakan protokol TCP/IP</li>
+          <li>Keamanan jaringan melibatkan firewall, encryption, dan VPN</li>
+          <li>Selalu gunakan password yang kuat dan update software</li>
+        </ul>
+      </div>
+
+      <!-- Navigation Buttons -->
+      <div class="navigation-buttons reveal">
+        <a href="materi-bab2.html" class="nav-button">
+          ← Bab Sebelumnya: Sistem Komputer
+        </a>
+        <a href="materi-bab4.html" class="nav-button">
+          Bab Selanjutnya: Analisis Data →
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">DILLABELAJAR.ID</div>
+      <p class="footer-text">Platform pembelajaran Informatika Kelas XI SMA</p>
+      <p class="footer-text">Belajar Yuk Biar Masa Depan Cerah</p>
+      <div class="footer-copyright">
+        <p>&copy; 2026 DILLABELAJAR.ID. All rights reserved.</p>
+        <p style="margin-top: 0.5rem;">Dibuat dengan ❤️ untuk siswa SMA Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
